@@ -175,6 +175,18 @@
     ]
   },
   {
+    "id": 151,
+    "category": "위시리스트",
+    "subCategory": "영화",
+    "title": "맘마미아!",
+    "rating": null,
+    "cover": "./images/mammamia.jpg",
+    "body": "아바(ABBA)의 명곡들과 그리스 섬의 눈부신 풍경이 어우러져 보는 내내 신난다는 평이 많아서 보고싶다.",
+    "tags": ["뮤지컬", "로맨틱코미디"],
+    "date": "2026. 11. 12",
+    "ott": [{"name": "왓챠", "url": "https://watcha.com/contents/m5NVa25"}, {"name": "웨이브", "url": "https://www.wavve.com/player/movie?movieid=MV_CG01_NU0000011214"}]
+  },
+  {
     "id": 148,
     "category": "위시리스트",
     "subCategory": "애니메이션",
