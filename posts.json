@@ -138,6 +138,17 @@
     ]
   },
   {
+    "id": 141,
+    "category": "드라마",
+    "title": "닥터X: 하얀 마피아의 시대",
+    "rating": 4.5,
+    "cover": "./images/doctorx.jpg",
+    "body": "먼치킨 설정이 살짝 과하고 심하게 사회비판적이라 오글거릴 때도 있었지만 의미 있는 드라마였다. 타임 킬링용으로 좋음. 난 듀원장아저씨가 젤루 좋음 ㅎㅎ",
+    "tags": ["메디컬", "누아르"],
+    "date": "2026. 11. 24",
+    "ott": [{"name": "넷플릭스", "url": "https://www.netflix.com/title/82682379"}]
+  },
+  {
     "id": 150,
     "category": "드라마",
     "title": "방과후 전쟁활동",
@@ -245,18 +256,6 @@
     "tags": ["시대극", "가족", "대하드라마"],
     "date": "2026. 10. 10",
     "ott": [{"name": "애플TV", "url": "https://tv.apple.com/kr/show/pachinko/umc.cmc.17vf6g68dy89kk1l1nnb6min4"}]
-  },
-  {
-    "id": 141,
-    "category": "위시리스트",
-    "subCategory": "드라마",
-    "title": "닥터X: 하얀 마피아의 시대",
-    "rating": null,
-    "cover": "./images/doctorx.jpg",
-    "body": "김지원의 첫 메디컬 도전작으로, 천재 외과의사가 병원 권력에 맞서는 다크 히어로물이라 기대돼서 보고싶다.",
-    "tags": ["메디컬", "누아르"],
-    "date": "2026. 10. 10",
-    "ott": [{"name": "넷플릭스", "url": "https://www.netflix.com/title/82682379"}]
   },
   {
     "id": 136,
