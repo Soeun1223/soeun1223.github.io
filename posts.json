@@ -1,13 +1,24 @@
 [
   {
+    "id": 153,
+    "category": "음악",
+    "title": "백화요란 - 리센느",
+    "rating": 5,
+    "cover": "./images/rescene_pulse.jpg",
+    "body": "이게 타이틀보다 더 좋음",
+    "tags": [],
+    "date": "2026. 12. 07"
+  },
+  {
     "id": 152,
     "category": "음악",
     "title": "Kiss n Tell - 에스파",
     "rating": 5,
-    "cover": null,
-    "body": "이 영상 꼭 봐야함 https://youtu.be/P7b2BdGBzQs?si=7LTRqDaMXYdmX62_",
+    "cover": "./images/kissntell.jpg",
+    "body": "디즈니 영상 꼭 봐야함",
     "tags": [],
-    "date": "2026. 12. 07"
+    "date": "2026. 12. 07",
+    "youtube": "https://youtu.be/P7b2BdGBzQs?si=7LTRqDaMXYdmX62_"
   },
   {
     "id": 146,
