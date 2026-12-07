@@ -138,6 +138,28 @@
     ]
   },
   {
+    "id": 139,
+    "category": "드라마",
+    "title": "100일의 거짓말",
+    "rating": 5,
+    "cover": "./images/100days.webp",
+    "body": "올해 최대의 기대작이였는데 기대에 부응하는 작품이였다. 내용 전개의 세세한 부분이 좀 신경쓰이고 좀 더 잘해볼 수 있었을 것 같아서 아쉽지만 그만큼 정을 줬던 드라마여서 그랬던 것 같다. 하루하루 회차가 적게 남는게 아까웠다. ",
+    "tags": ["로맨스", "정치", "시대극"],
+    "date": "2026. 12. 06",
+    "ott": [{"name": "넷플릭스", "url": "https://www.netflix.com/title/82682433"}, {"name": "티빙", "url": "https://www.tving.com/contents/P001791340"}]
+  },
+  {
+    "id": 142,
+    "category": "드라마",
+    "title": "재혼황후",
+    "rating": 5,
+    "cover": "./images/remarried.jpg",
+    "body": "되게 잘 만들어진 B급 드라마 같았는데 난 솔직히 마음에 든다.. 뇌 빼고 보면서 웃을 수 있었다. 한국인이 좋아할만한 소재를 왕창 넣은 비빔밥에다가 크림소스를 넣어먹는 느낌이였다.. ",
+    "tags": ["로맨스", "판타지", "궁중"],
+    "date": "2026. 12. 06",
+    "ott": [{"name": "디즈니+", "url": "https://www.disneyplus.com/ko-kr/browse/entity-b02d61cd-3aab-4412-b33d-3512712a91f0"}]
+  },
+  {
     "id": 141,
     "category": "드라마",
     "title": "닥터X: 하얀 마피아의 시대",
@@ -234,18 +256,6 @@
     "ott": [{"name": "넷플릭스", "url": "https://www.netflix.com/title/81716080"}]
   },
   {
-    "id": 142,
-    "category": "위시리스트",
-    "subCategory": "드라마",
-    "title": "재혼황후",
-    "rating": null,
-    "cover": "./images/remarried.jpg",
-    "body": "원작에 새가 나오는데 제대로 구현할 수 있을지 걱정된다. 그래도 찍먹 예정",
-    "tags": ["로맨스", "판타지", "궁중"],
-    "date": "2026. 10. 10",
-    "ott": [{"name": "디즈니+", "url": "https://www.disneyplus.com/ko-kr/browse/entity-b02d61cd-3aab-4412-b33d-3512712a91f0"}]
-  },
-  {
     "id": 140,
     "category": "위시리스트",
     "subCategory": "드라마",
@@ -298,18 +308,6 @@
     "ott": [
       { "name": "넷플릭스", "url": "https://www.netflix.com/title/82875994" }
     ]
-  },
-  {
-    "id": 139,
-    "category": "위시리스트",
-    "subCategory": "드라마",
-    "title": "100일의 거짓말",
-    "rating": null,
-    "cover": "./images/100days.webp",
-    "body": "시대극 배경 속 정치와 로맨스가 얽히는 서사가 흥미롭다는 평이 많아서 보고싶다.",
-    "tags": ["로맨스", "정치", "시대극"],
-    "date": "2026. 09. 27",
-    "ott": [{"name": "넷플릭스", "url": "https://www.netflix.com/title/82682433"}, {"name": "티빙", "url": "https://www.tving.com/contents/P001791340"}]
   },
   {
     "id": 110,
